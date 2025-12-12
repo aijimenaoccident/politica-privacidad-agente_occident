@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad - Anabel Seguros e inversiones </title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: repeating-linear-gradient(
+                45deg,
+                transparent,
+                transparent 10px,
+                rgba(255,255,255,0.05) 10px,
+                rgba(255,255,255,0.05) 20px
+            );
+            animation: slide 20s linear infinite;
+        }
+        
+        @keyframes slide {
+            0% { transform: translate(-50%, -50%) rotate(0deg); }
+            100% { transform: translate(-50%, -50%) rotate(360deg); }
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .header .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .last-updated {
+            background: #f8f9fa;
+            padding: 15px;
+            border-left: 4px solid #667eea;
+            margin-bottom: 30px;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .section {
+            margin-bottom: 35px;
+            padding: 25px;
+            border-radius: 10px;
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            transition: all 0.3s ease;
+        }
+        
+        .section:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .section h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.4em;
+            display: flex;
+            align-items: center;
+        }
+        
+        .section h2::before {
+            content: '📋';
+            margin-right: 10px;
+            font-size: 1.2em;
+        }
+        
+        .section h2:nth-child(1)::before { content: '🔒'; }
+        .section:nth-child(3) h2::before { content: '📊'; }
+        .section:nth-child(4) h2::before { content: '💬'; }
+        .section:nth-child(5) h2::before { content: '🎯'; }
+        .section:nth-child(6) h2::before { content: '⏰'; }
+        .section:nth-child(7) h2::before { content: '🛡️'; }
+        .section:nth-child(8) h2::before { content: '👤'; }
+        .section:nth-child(9) h2::before { content: '🌍'; }
+        .section:nth-child(10) h2::before { content: '📞'; }
+        
+        .section p, .section li {
+            margin-bottom: 10px;
+            text-align: justify;
+        }
+        
+        .section ul {
+            padding-left: 20px;
+        }
+        
+        .section li {
+            margin-bottom: 8px;
+        }
+        
+        .highlight {
+            background: linear-gradient(120deg, #a8edea 0%, #fed6e3 100%);
+            padding: 3px 6px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+        
+        .company-info {
+            background: linear-gradient(135deg, #34495e 0%, #2c3e50 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .company-info h3 {
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        .company-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .company-item {
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .contact-info {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        .contact-info h3 {
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        .contact-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .contact-item {
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background: #2c3e50;
+            color: white;
+            font-size: 0.9em;
+        }
+        
+        .meta-section {
+            background: #e8f4fd;
+            border-left: 4px solid #1877f2;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                margin: 10px;
+                border-radius: 10px;
+            }
+            
+            .header {
+                padding: 30px 20px;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+            
+            .section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Política de Privacidad</h1>
+            <div class="subtitle">Anabel Seguros e inversiones  - WhatsApp Business API</div>
+        </div>
+        
+        <div class="content">
+            <div class="last-updated">
+                <strong>Última actualización:</strong> 12 de diciembre de 2025<br>
+                <strong>Vigencia:</strong> Esta política es efectiva desde la fecha de publicación
+            </div>
+
+            <div class="company-info">
+                <h3>🏢 Información del Responsable del Tratamiento</h3>
+                <div class="company-details">
+                    <div class="company-item">
+                        <strong>Razón Social:</strong><br>
+                        Anabel Seguros e inversiones  S.L.
+                    </div>
+                    <div class="company-item">
+                        <strong>Dirección:</strong><br>
+                        Calle Chillar, 2<br>
+                        29780 Nerja, Málaga, España
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>Información General</h2>
+                <p>En <span class="highlight">Anabel Seguros e inversiones  S.L.</span>, actuamos como responsable del tratamiento de sus datos personales y nos comprometemos a proteger y respetar su privacidad conforme al Reglamento General de Protección de Datos (RGPD) y la Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD).</p>
+                <p>Esta política explica cómo recopilamos, utilizamos y protegemos su información personal cuando utilizamos <span class="highlight">WhatsApp Business API</span> para establecer comunicaciones comerciales con clientes potenciales que han mostrado interés previo en nuestros servicios inmobiliarios.</p>
+                <p><strong>Base legal del tratamiento:</strong> El tratamiento se basa en el interés legítimo de la empresa (Art. 6.1.f RGPD) para el desarrollo de actividad comercial, habiendo el interesado iniciado previamente una relación comercial o mostrado interés en nuestros servicios.</p>
+            </div>
+            
+            <div class="section">
+                <h2>Datos que Recopilamos</h2>
+                <p>Para proporcionar nuestro servicio de comunicaciones comerciales inmobiliarias, recopilamos y procesamos los siguientes datos:</p>
+                <ul>
+                    <li><strong>Datos identificativos:</strong> Nombre, apellidos, número de teléfono</li>
+                    <li><strong>Datos de contacto:</strong> Email, dirección (si fue proporcionada)</li>
+                    <li><strong>Datos de comunicación:</strong> Registro de mensajes enviados y respuestas</li>
+                    <li><strong>Datos técnicos:</strong> Información de entrega de mensajes WhatsApp</li>
+                </ul>
+            </div>
+            
+            <div class="section meta-section">
+                <h2>Uso de WhatsApp Business API y Relación con Meta</h2>
+                <p>Utilizamos <span class="highlight">WhatsApp Business API</span>, una plataforma propiedad de <span class="highlight">Meta Platforms, Inc.</span> para enviar comunicaciones comerciales. Es importante que comprenda lo siguiente:</p>
+                <ul>
+                    <li><strong>Proveedor del servicio:</strong> WhatsApp Business API es operado por Meta Platforms, Inc., con sede en Estados Unidos</li>
+                    <li><strong>Transferencias internacionales:</strong> Sus datos pueden ser transferidos y procesados en servidores de Meta ubicados fuera del Espacio Económico Europeo, incluyendo Estados Unidos</li>
+                    <li><strong>Políticas aplicables:</strong> El uso de WhatsApp está sujeto también a los Términos de Servicio de WhatsApp Business y la Política de Privacidad de Meta</li>
+                    <li><strong>Cifrado end-to-end:</strong> Las comunicaciones están protegidas por el cifrado de WhatsApp</li>
+                    <li><strong>Plantillas aprobadas:</strong> Solo utilizamos plantillas de mensaje pre-aprobadas por Meta</li>
+                    <li><strong>No almacenamiento de conversaciones:</strong> No almacenamos el contenido de las conversaciones de WhatsApp</li>
+                </ul>
+                <p><strong>Salvaguardias para transferencias:</strong> Meta Platforms cumple con las Cláusulas Contractuales Tipo de la UE y está certificado bajo marcos de protección de datos reconocidos internacionalmente.</p>
+            </div>
+            
+            <div class="section">
+                <h2>Finalidades del Tratamiento</h2>
+                <p>Utilizamos sus datos personales exclusivamente para las siguientes finalidades legítimas:</p>
+                <ul>
+                    <li><strong>Comunicaciones comerciales personalizadas:</strong> Envío de información sobre propiedades que puedan ser de su interés</li>
+                    <li><strong>Seguimiento comercial:</strong> Respuesta a consultas realizadas en portales inmobiliarios o contactos directos</li>
+                    <li><strong>Marketing directo:</strong> Envío de ofertas, promociones y novedades de nuestros servicios</li>
+                    <li><strong>Gestión de la relación comercial:</strong> Mantenimiento y desarrollo de relaciones con clientes potenciales</li>
+                    <li><strong>Análisis de efectividad:</strong> Medición de la eficacia de nuestras comunicaciones</li>
+                    <li><strong>Cumplimiento legal:</strong> Atender requerimientos legales y regulatorios</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Legitimación y Consentimiento</h2>
+                <p>El tratamiento de sus datos se basa en:</p>
+                <ul>
+                    <li><strong>Interés legítimo (Art. 6.1.f RGPD):</strong> Para el desarrollo de nuestra actividad comercial cuando existe una relación previa o interés manifestado</li>
+                    <li><strong>Consentimiento (Art. 6.1.a RGPD):</strong> Cuando expresamente autoriza el envío de comunicaciones comerciales</li>
+                    <li><strong>Cumplimiento de obligaciones legales:</strong> Para atender requerimientos fiscales y mercantiles</li>
+                </ul>
+                <p><strong>Derecho de oposición:</strong> Usted puede oponerse en cualquier momento al tratamiento de sus datos para fines de marketing directo.</p>
+            </div>
+            
+            <div class="section">
+                <h2>Retención de Datos</h2>
+                <p>Conservamos sus datos personales durante los siguientes períodos:</p>
+                <ul>
+                    <li><strong>Relación comercial activa:</strong> Mientras mantenga interés en nuestros servicios o no se oponga al tratamiento</li>
+                    <li><strong>Tras finalización de la relación:</strong> 3 años desde la última comunicación</li>
+                    <li><strong>Obligaciones legales:</strong> El tiempo que requiera la legislación fiscal y mercantil (mínimo 6 años)</li>
+                    <li><strong>Registro de oposición:</strong> Mantenemos permanentemente un registro de quienes se han opuesto al tratamiento</li>
+                </ul>
+                <p>Transcurridos estos plazos, procedemos a la eliminación segura de sus datos o a su anonimización.</p>
+            </div>
+            
+            <div class="section">
+                <h2>Seguridad de los Datos</h2>
+                <p>Implementamos medidas de seguridad técnicas y organizativas apropiadas:</p>
+                <ul>
+                    <li><strong>Cifrado:</strong> Comunicaciones protegidas mediante HTTPS/TLS y cifrado end-to-end de WhatsApp</li>
+                    <li><strong>Control de acceso:</strong> Acceso restringido mediante autenticación y autorización</li>
+                    <li><strong>Infraestructura segura:</strong> Servidores protegidos con firewalls y sistemas de monitorización</li>
+                    <li><strong>Copias de seguridad:</strong> Respaldo regular de datos con cifrado</li>
+                    <li><strong>Auditorías de seguridad:</strong> Revisiones periódicas de nuestros sistemas</li>
+                    <li><strong>Formación del personal:</strong> Capacitación continua en protección de datos</li>
+                    <li><strong>Incidentes de seguridad:</strong> Protocolo establecido para notificación de brechas de seguridad</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Transferencias Internacionales</h2>
+                <p>Sus datos pueden ser transferidos fuera del Espacio Económico Europeo en los siguientes casos:</p>
+                <ul>
+                    <li><strong>Meta Platforms (WhatsApp):</strong> Transferencia a Estados Unidos bajo Cláusulas Contractuales Tipo</li>
+                    <li><strong>Proveedores de servicios:</strong> Algunos proveedores tecnológicos pueden estar ubicados en terceros países con nivel de protección adecuado</li>
+                </ul>
+                <p><strong>Salvaguardias aplicadas:</strong> Todas las transferencias se realizan con las garantías adecuadas establecidas en el RGPD, incluyendo Cláusulas Contractuales Tipo de la UE y certificaciones de adecuación.</p>
+            </div>
+            
+            <div class="section">
+                <h2>Sus Derechos como Titular de los Datos</h2>
+                <p>Conforme al RGPD, usted tiene los siguientes derechos:</p>
+                <ul>
+                    <li><strong>Derecho de acceso (Art. 15):</strong> Conocer qué datos tenemos sobre usted y cómo los tratamos</li>
+                    <li><strong>Derecho de rectificación (Art. 16):</strong> Corregir datos inexactos o incompletos</li>
+                    <li><strong>Derecho de supresión (Art. 17):</strong> Solicitar la eliminación de sus datos</li>
+                    <li><strong>Derecho de limitación (Art. 18):</strong> Restringir el procesamiento de sus datos</li>
+                    <li><strong>Derecho de oposición (Art. 21):</strong> Oponerse al tratamiento, especialmente para marketing directo</li>
+                    <li><strong>Derecho de portabilidad (Art. 20):</strong> Recibir sus datos en formato estructurado</li>
+                    <li><strong>Derecho a retirar el consentimiento:</strong> Cuando el tratamiento se base en consentimiento</li>
+                    <li><strong>Derecho a presentar reclamación:</strong> Ante la Agencia Española de Protección de Datos</li>
+                </ul>
+                <p><strong>Ejercicio de derechos:</strong> Puede ejercer sus derechos enviando un email a info@athomecostadelsol.com o respondiendo "BAJA" a cualquier mensaje de WhatsApp.</p>
+            </div>
+            
+            <div class="contact-info">
+                <h3>📞 Información de Contacto y Ejercicio de Derechos</h3>
+                <p>Para cualquier consulta sobre esta política de privacidad, ejercer sus derechos o presentar reclamaciones:</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <strong>📧 Delegado de Protección de Datos</strong><br>
+                        info@athomecostadelsol.com
+                    </div>
+                    <div class="contact-item">
+                        <strong>📧 Información General</strong><br>
+                        info@athomecostadelsol.com
+                    </div>
+                    <div class="contact-item">
+                        <strong>📱 Teléfono</strong><br>
+                        +34 673 121 765
+                    </div>
+                    <div class="contact-item">
+                        <strong>📍 Dirección Postal</strong><br>
+                        Calle Chillar, 2<br>
+                        29780 Nerja, Málaga
+                    </div>
+                    <div class="contact-item">
+                        <strong>🛡️ Autoridad de Control</strong><br>
+                        Agencia Española de Protección de Datos<br>
+                        www.aepd.es
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>Modificaciones de la Política</h2>
+                <p>Nos reservamos el derecho de actualizar esta política de privacidad para reflejar cambios en nuestras prácticas, servicios o requisitos legales.</p>
+                <p><strong>Notificación de cambios:</strong> Le informaremos sobre cambios significativos mediante:</p>
+                <ul>
+                    <li>Publicación de la nueva versión en esta página web</li>
+                    <li>Notificación por WhatsApp cuando los cambios afecten significativamente al tratamiento</li>
+                    <li>Email a la dirección proporcionada cuando esté disponible</li>
+                </ul>
+                <p><strong>Fecha de efectividad:</strong> Los cambios entrarán en vigor inmediatamente tras su publicación, salvo disposición contraria.</p>
+            </div>
+
+            <div class="section">
+                <h2>Enlaces a Políticas de Terceros</h2>
+                <p>Para su completa información, le recomendamos revisar también:</p>
+                <ul>
+                    <li><strong>Política de Privacidad de Meta:</strong> <a href="https://www.facebook.com/privacy/policy" target="_blank" style="color: #1877f2;">facebook.com/privacy/policy</a></li>
+                    <li><strong>Términos de WhatsApp Business:</strong> <a href="https://www.whatsapp.com/legal/business-terms" target="_blank" style="color: #25d366;">whatsapp.com/legal/business-terms</a></li>
+                    <li><strong>Política de WhatsApp:</strong> <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" style="color: #25d366;">whatsapp.com/legal/privacy-policy</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer">
+            © 2025 Anabel Seguros e inversiones  S.L. - Todos los derechos reservados | Política de Privacidad v4.0 WhatsApp Business API Compliant<br>
+            <small>Esta política cumple con RGPD, LOPDGDD y requisitos específicos de Meta para WhatsApp Business API</small>
+        </div>
+    </div>
+</body>
+</html>
